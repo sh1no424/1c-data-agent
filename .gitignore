@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+config.local.json
+*.pem
+*.key
+
+# 1C metadata and client data
+metadata/
+data/
+exports/
+dumps/
+*.xml
+*.xlsx
+*.xls
+*.csv
+*.dt
+*.1cd
+
+# Agent sessions and results
+sessions/
+history/
+results/
+cache/
+logs/
+*.log
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
